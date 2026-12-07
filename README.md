@@ -24,6 +24,7 @@ Bu bağlantı her zaman en son sürümü indirir.
 |---|---|
 | ![Ana menü](screenshots/menu.png) | ![Kanal listesi](screenshots/channels.png) |
 | ![Oynatıcı ve kanal listesi](screenshots/player.png) | ![Liste ekleme](screenshots/sources.png) |
+| ![Telefondan QR ile ekleme](screenshots/qr.png) | |
 
 <sub>Ekran görüntülerinde [iptv-org](https://github.com/iptv-org/iptv) projesinin herkese açık haber kanalları kullanıldı.</sub>
 
@@ -99,6 +100,7 @@ This link always downloads the latest version.
 |---|---|
 | ![Main menu](screenshots/menu.png) | ![Channel list](screenshots/channels.png) |
 | ![Player with channel list](screenshots/player.png) | ![Adding a playlist](screenshots/sources.png) |
+| ![Adding a playlist from the phone with QR](screenshots/qr.png) | |
 
 <sub>Screenshots use the free public news channels from [iptv-org](https://github.com/iptv-org/iptv).</sub>
 
